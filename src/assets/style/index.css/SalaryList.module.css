@@ -1,0 +1,17 @@
+.salary-list {
+  outline: 0.125rem solid lightyellow;
+  font-family: Arial, Helvetica, sans-serif;
+  color: lightyellow;
+}
+.salary-list__container {
+  max-width: 75rem;
+}
+.salary-list__content {
+  padding: 1.25rem;
+}
+.salary-list__content ul {
+  font-size: 1.875rem;
+}
+.salary-list__content ul li:not(:last-child) {
+  margin-bottom: 0.625rem;
+}

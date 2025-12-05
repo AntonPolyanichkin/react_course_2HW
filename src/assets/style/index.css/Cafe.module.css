@@ -1,0 +1,112 @@
+.cafe {
+  font-family: Arial, Helvetica, sans-serif;
+  outline: 0.125rem solid lightyellow;
+}
+.cafe__container {
+  max-width: 75rem;
+  margin: 0 auto;
+}
+.cafe__content {
+  padding: 1.875rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 2rem;
+}
+.cafe__order-input {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 0.75rem;
+  max-width: 20rem;
+}
+
+.new-order__label {
+  font-size: 1.25rem;
+  color: lightyellow;
+}
+.new-order__input {
+  padding: 0.5rem 0.75rem;
+  border: 0.125rem solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 1.125rem;
+}
+.new-order__button {
+  padding: 0.5rem 0.75rem;
+  border: 0.125rem solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+.new-order__button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cafe__table-wrap {
+  overflow-x: auto;
+}
+
+.table-cafe {
+  width: 100%;
+  border-collapse: collapse;
+  outline: 0.125rem solid #fff;
+}
+.table-cafe th {
+  color: lightyellow;
+  padding: 1rem;
+  font-size: 1.25rem;
+  text-align: left;
+  border-right: 0.125rem solid #fff;
+}
+.table-cafe__cell {
+  padding: 1rem;
+  border-right: 0.125rem solid #fff;
+}
+.table-cafe__item {
+  outline: 0.125rem solid lightyellow;
+  padding: 0.75rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 1rem;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+.table-cafe__item:hover {
+  -webkit-transform: scale(1.05);
+      -ms-transform: scale(1.05);
+          transform: scale(1.05);
+}
+.table-cafe__button {
+  padding: 0.3rem 0.75rem;
+  border: 0.125rem solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+.table-cafe__button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.table-cafe__item {
+  color: #fff;
+}

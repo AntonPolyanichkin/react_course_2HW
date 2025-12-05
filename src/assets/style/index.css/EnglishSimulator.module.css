@@ -1,0 +1,14 @@
+.english-simulator {
+  font-family: Arial, Helvetica, sans-serif;
+  outline: 0.125rem solid lightyellow;
+  padding: 0.625rem;
+}
+.english-simulator__container {
+  max-width: 75rem;
+}
+.english-simulator__content {
+  max-width: 25rem;
+  outline: 0.125rem solid rgb(190, 190, 147);
+  padding: 1.25rem;
+  margin: 0 auto;
+}

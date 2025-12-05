@@ -1,0 +1,15 @@
+.article{
+	font-family: Arial, Helvetica, sans-serif;
+	outline: .125rem solid lightyellow;
+	&__container{
+		max-width: 75rem;
+	}
+	&__content{
+		display: flex;
+		flex-direction: column;
+		gap: 1.875rem;
+		flex-wrap: wrap;
+
+		padding: 1.875rem;
+	}
+}

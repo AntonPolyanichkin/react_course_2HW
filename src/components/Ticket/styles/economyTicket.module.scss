@@ -1,0 +1,43 @@
+.economy-container {
+	width: 100%;
+	padding: 1.25rem;
+	background: #f5f5f5; // простий сіренький фон
+	border: 1px solid #ddd;
+	border-radius: 0.5rem;
+}
+
+.economy-container__form-wrap {
+	max-width: 40rem;
+	margin: 0 auto;
+}
+
+.economy-container__form {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+
+	select {
+		padding: 0.5rem 0.75rem;
+		font-size: 1rem;
+
+		background: #ffffff;
+		border: 1px solid #ccc;
+		border-radius: 0.35rem;
+
+		cursor: pointer;
+
+		transition:
+			border-color 0.2s ease,
+			box-shadow 0.2s ease;
+
+		&:hover {
+			border-color: #999;
+		}
+
+		&:focus {
+			outline: none;
+			border-color: #666;
+			box-shadow: 0 0 0.25rem rgba(0, 0, 0, 0.15);
+		}
+	}
+}

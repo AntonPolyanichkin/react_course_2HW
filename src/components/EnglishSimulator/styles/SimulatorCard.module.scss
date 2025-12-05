@@ -1,0 +1,69 @@
+.card{
+	padding: 1.25rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.25rem;
+
+	&__picture-wrap{
+		width: 12.5rem;
+		height: 12.5rem;
+		aspect-ratio: 1 / 1;
+		& img{
+			width: 100%;
+			height: 100%;
+			border-radius: .625rem;
+			object-fit: contain;
+			transition: all 0.3s;
+			&:hover{
+				transform: translateY(-0.625rem);
+				transition: all 0.5s;
+			}
+		}
+	}
+	&__word{
+		font-size: 1.875rem;
+		color: lightgoldenrodyellow;
+		line-height: 1.2;
+	}
+	&__label{
+		@extend .card__word;
+		font-size: 1.25rem ;
+	}
+	&__input{
+		padding-block: .3125rem;
+		padding-inline: .625rem;
+		background-color: #fdfcd2;
+		border-radius: .625rem;
+		transition: background-color  0.3s;
+		&:focus, &:focus-visible{
+			outline: .125rem solid rgb(107, 107, 38);
+		}
+
+		&:focus{
+			background-color: #e0df88;
+			transition: background-color  0.5s;
+		}
+	}
+	&__button{
+		padding: .625rem;
+		background-color: #e0df88;
+		border-radius: .625rem;
+		min-width: 100%;
+		transition: background-color  0.3s;
+		&:hover{
+			background-color: #b5b35e;
+			transition: background-color  0.5s;
+		}
+		 &:focus-visible{
+			outline: .125rem solid rgb(107, 107, 38);
+		}
+	}
+}
+
+.coorect-answer{
+	outline: .125rem solid lightgreen
+}
+.incorrect-answer{
+	outline: .125rem solid lightcoral;
+}

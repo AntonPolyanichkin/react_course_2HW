@@ -1,0 +1,74 @@
+.user-check {
+  font-family: Arial, Helvetica, sans-serif;
+  outline: 0.125rem solid lightyellow;
+}
+.user-check__container {
+  max-width: 75rem;
+}
+.user-check__content {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 1.25rem;
+  color: lightyellow;
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+.user-check__content p {
+  padding-bottom: 1.25rem;
+}
+.user-check__content input {
+  background-color: #fff;
+  color: black;
+  font-size: 1.5625rem;
+  border-radius: 0.625rem;
+  padding-block: 1.25rem;
+  padding-left: 0.625rem;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+.user-check__content input:focus,
+.user-check__content input :focus-visible {
+  outline: 0.125rem solid lightyellow;
+}
+.user-check__content input:focus {
+  background-color: #f0ffbe;
+  -webkit-transition: background-color 0.5s;
+  transition: background-color 0.5s;
+}
+.user-check__button {
+  width: 100%;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-radius: 1.25rem;
+  color: black;
+  text-align: center;
+  background-color: rgb(255, 255, 208);
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+.user-check__button:hover {
+  background-color: rgb(146, 146, 94);
+  -webkit-transition: background-color 0.5s;
+  transition: background-color 0.5s;
+  cursor: pointer;
+}
+
+.ivan-login,
+.error {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.375rem;
+  margin-bottom: 1.25rem;
+}
+
+.ivan-login {
+  color: lightblue;
+}
+
+.error {
+  color: lightcoral;
+}

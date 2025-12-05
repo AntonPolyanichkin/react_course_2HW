@@ -1,0 +1,43 @@
+.check-ticket {
+	font-family: Arial, Helvetica, sans-serif;
+	outline: 0.1875rem solid lightyellow;
+	padding-block: 1.25rem;
+
+	&__container {
+		max-width: 75rem;
+	}
+	&__content {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 1.25rem;
+		padding: 1.25rem;
+	}
+	&__form {
+		& select {
+			padding: 0.75rem 1rem;
+			width: 15rem;
+
+			background-color: #1a1a1a;
+			color: #fff;
+
+			border: 0.125rem solid #444;
+			border-radius: 0.5rem;
+
+			font-size: 1rem;
+			cursor: pointer;
+
+			outline: none;
+			transition: 0.25s ease;
+
+			&:focus {
+				border-color: lightyellow;
+				box-shadow: 0 0 0.5rem rgba(255, 255, 224, 0.6);
+			}
+			&:hover {
+				border-color: #666;
+			}
+		}
+	}
+}

@@ -1,0 +1,10 @@
+.picture-container {
+	align-self: center;
+	margin-bottom: 1.25rem;
+	aspect-ratio: 1 / 1;
+	width: 15.625rem;
+	height: 15.625rem;
+	& img {
+		object-fit: contain;
+	}
+}
